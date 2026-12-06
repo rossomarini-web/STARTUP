@@ -1,9 +1,9 @@
-# Trabajos individualizados para jugadores
+# TRABAJOS INDIVIDUALIZADOS
 
-App web de Tomás Marini (Lic. en Alto Rendimiento Deportivo) para armar y seguir los trabajos individualizados de cada jugador.
+App web de Tomás Marini (Lic. en Alto Rendimiento Deportivo) para armar y seguir los trabajos individualizados de cada deportista.
 
-- **Preparador:** entra con su mail de administrador y tiene el panel completo (jugadores, rutinas, rutinas estándar, protocolos, microciclos, registros e informes).
-- **Jugadores:** crean su cuenta con mail y contraseña, ingresan el código de acceso una sola vez y ven solo sus semanas; cargan wellness, pesos y RPE.
+- **Preparador:** entra con su mail de administrador y tiene el panel completo (deportistas, rutinas, rutinas estándar, protocolos, microciclos, registros e informes).
+- **Deportistas:** crean su cuenta con mail y contraseña, ingresan el código de acceso una sola vez y ven solo sus semanas; cargan wellness, pesos y RPE.
 
 ## Cómo está armada
 - Página estática (`index.html`), publicada en Netlify.

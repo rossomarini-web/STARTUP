@@ -12,14 +12,14 @@ service cloud.firestore {
     match /{document=**} {
       allow read, write: if esAdmin();
     }
-    // Cada jugador solo lee lo que el preparador le publicó.
+    // Cada deportista solo lee lo que el preparador le publicó.
     match /asig/{u} {
       allow read: if esUsuario(u);
       match /reg/{r} {
         allow read: if esUsuario(u);
       }
     }
-    // Cada jugador escribe solo sus respuestas (código, pesos, RPE, wellness).
+    // Cada deportista escribe solo sus respuestas (código, pesos, RPE, wellness).
     match /resp/{u} {
       allow read, write: if esUsuario(u);
       match /{sub}/{d} {
