@@ -31,7 +31,7 @@ const css=`#fbl{position:fixed;inset:0;z-index:9999;background:#f3f1ee;display:f
 #fbl .lk{display:block;text-align:center;margin-top:14px;color:#1d5fbf;font-size:15px;cursor:pointer;background:none;border:0;text-decoration:underline;min-height:0;width:auto;margin-left:auto;margin-right:auto}
 #fbl .er{color:#c8102e;font-weight:600;font-size:14px;margin-top:10px;min-height:1em}
 #fbl .ok{color:#1d7a3a}
-#fbout{position:fixed;right:10px;bottom:10px;z-index:60;background:#fff;border:1px solid #d9d5cf;border-radius:999px;padding:6px 12px;font:600 13px Barlow,sans-serif;color:#5d5d63;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+#fbout{position:fixed;left:10px;bottom:10px;z-index:60;background:#fff;border:1px solid #d9d5cf;border-radius:999px;padding:6px 12px;font:600 13px Barlow,sans-serif;color:#5d5d63;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 @media print{#fbout{display:none}}`;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
