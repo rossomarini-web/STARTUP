@@ -1,7 +1,6 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // El preparador (mail de administrador) puede leer y escribir todo.
     function esAdmin() {
       return request.auth != null
         && request.auth.token.email in ['rossomarini@gmail.com'];
@@ -9,26 +8,33 @@ service cloud.firestore {
     function esUsuario(u) {
       return request.auth != null && request.auth.uid == u;
     }
-    match /{document=**} {
-      allow read, write: if esAdmin();
+    function cod(c) {
+      return /databases/$(database)/documents/codigos/$(c);
     }
-    // Cada deportista solo lee lo que el preparador le publicó.
+    match /{document=**} { allow read, write: if esAdmin(); }
+    match /codigos/{c} {
+      allow get: if request.auth != null;
+      allow update: if request.auth != null
+        && !('uid' in resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid;
+    }
     match /asig/{u} {
       allow read: if esUsuario(u);
-      match /reg/{r} {
-        allow read: if esUsuario(u);
-      }
+      allow create: if esUsuario(u)
+        && exists(cod(request.resource.data.codigo))
+        && get(cod(request.resource.data.codigo)).data.jugId == request.resource.data.jugId
+        && !('uid' in get(cod(request.resource.data.codigo)).data);
+      match /reg/{r} { allow read: if esUsuario(u); }
     }
-    // Cada deportista escribe solo sus respuestas (código, pesos, RPE, wellness).
+    match /pub/{j}/reg/{r} {
+      allow read: if request.auth != null
+        && get(/databases/$(database)/documents/asig/$(request.auth.uid)).data.jugId == j;
+    }
     match /resp/{u} {
       allow read, write: if esUsuario(u);
-      match /{sub}/{d} {
-        allow read, write: if esUsuario(u);
-      }
+      match /{sub}/{d} { allow read, write: if esUsuario(u); }
     }
-    // Perfil propio (nombre y mail).
-    match /perfiles/{u} {
-      allow read, write: if esUsuario(u);
-    }
+    match /perfiles/{u} { allow read, write: if esUsuario(u); }
   }
 }
