@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // El preparador (mail de administrador) puede leer y escribir todo.
+    function esAdmin() {
+      return request.auth != null
+        && request.auth.token.email in ['rossomarini@gmail.com'];
+    }
+    function esUsuario(u) {
+      return request.auth != null && request.auth.uid == u;
+    }
+    match /{document=**} {
+      allow read, write: if esAdmin();
+    }
+    // Cada jugador solo lee lo que el preparador le publicó.
+    match /asig/{u} {
+      allow read: if esUsuario(u);
+      match /reg/{r} {
+        allow read: if esUsuario(u);
+      }
+    }
+    // Cada jugador escribe solo sus respuestas (código, pesos, RPE, wellness).
+    match /resp/{u} {
+      allow read, write: if esUsuario(u);
+      match /{sub}/{d} {
+        allow read, write: if esUsuario(u);
+      }
+    }
+    // Perfil propio (nombre y mail).
+    match /perfiles/{u} {
+      allow read, write: if esUsuario(u);
+    }
+  }
+}
