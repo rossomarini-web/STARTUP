@@ -6,7 +6,7 @@ App web de Tomás Marini (Lic. en Alto Rendimiento Deportivo) para armar y segui
 - **Deportistas:** crean su cuenta con mail y contraseña, ingresan el código de acceso una sola vez y ven solo sus semanas; cargan wellness, pesos y RPE.
 
 ## Cómo está armada
-- Página estática (`index.html`), publicada en Netlify.
+- Página estática (`index.html`), publicada en Cloudflare.
 - Login y base de datos en Firebase (`firebase-config.js`, `fb.js`).
 - Reglas de seguridad de la base: `firestore.rules` (se pegan en Firebase → Firestore → Reglas).
 - Instalable en el celular (`manifest.webmanifest`, `sw.js`).
