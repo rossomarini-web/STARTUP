@@ -1398,7 +1398,7 @@ const wkName=r=>r.semana||('Semana del '+fShort(wkStart(r)));
 function pRender(){const v=$('#view');
 document.querySelector('header h1').textContent='Mi plan de trabajo';
 $('#sub').textContent=P.link&&P.link.nombre?P.link.nombre+(P.link.club?' · '+clubName(P.link.club):''):'Trabajo individual, wellness y RPE';
-$('#tabs').innerHTML=P.link?[['sem','Mis semanas'],['mis','Wellness y RPE'],['prog','Mi progreso']].map(([k,l])=>`<button role="tab" data-ptab="${k}" aria-selected="${P.tab===k}">${l}</button>`).join(''):'';
+$('#tabs').innerHTML=P.link?[['prog','Mi progreso'],['sem','Mis semanas'],['mis','Wellness y RPE']].map(([k,l])=>`<button role="tab" data-ptab="${k}" aria-selected="${P.tab===k}">${l}</button>`).join(''):'';
 if(P.link===undefined){v.innerHTML='<div class="card empty">Cargando…</div>';return}
 if(!P.link){v.innerHTML=pLinkHTML();return}
 if(P.tab==='mis'){v.innerHTML=P.v.s==='edit'?pEditHTML():pMisHTML();return}
