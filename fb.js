@@ -47,7 +47,7 @@ function bindInst(el){const b=el.querySelector('#fbinst');if(!b)return;b.onclick
 function box(){let el=document.getElementById('fbl');if(!el){el=document.createElement('div');el.id='fbl';document.body.appendChild(el)}return el}
 function draw(err,ok){const el=box();
  const t=mode==='up'?'Crear cuenta':mode==='rs'?'Recuperar contraseña':'Entrar';
- el.innerHTML=`<div class="bx"><h1>Trabajos individualizados</h1><p>${mode==='up'?'Creá tu cuenta con tu mail. Después ingresás el código que te pasó tu preparador físico.':mode==='rs'?'Te mandamos un mail para crear una contraseña nueva.':'Entrá con tu mail y contraseña.'}</p>
+ el.innerHTML=`<div class="bx"><h1>TRABAJOS INDIVIDUALIZADOS</h1><p>${mode==='up'?'Creá tu cuenta con tu mail. Después ingresás el código que te pasó tu preparador físico.':mode==='rs'?'Te mandamos un mail para crear una contraseña nueva.':'Entrá con tu mail y contraseña.'}</p>
  <form id="fbf" novalidate>${mode==='up'?`<label for="fbn">Nombre y apellido</label><input id="fbn" autocomplete="name" required>`:''}
  <label for="fbe">Mail</label><input id="fbe" name="email" type="email" autocomplete="username" inputmode="email" required>
  ${mode!=='rs'?`<label for="fbp">Contraseña</label><div class="pw"><input id="fbp" name="password" type="password" autocomplete="${mode==='up'?'new-password':'current-password'}" minlength="6" required><button type="button" class="eye" id="fbeye" aria-label="Mostrar contraseña" aria-pressed="false">Ver</button></div><label class="chk"><input type="checkbox" id="fbkeep" checked> Mantener la sesión iniciada en este dispositivo</label>`:''}
