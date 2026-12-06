@@ -58,7 +58,7 @@ function draw(err,ok){const el=box();
 auth.onAuthStateChanged(u=>{
  if(!u){if(started){location.reload();return}draw();return}
  const el=document.getElementById('fbl');if(el)el.remove();
- if(!document.getElementById('fbout')){const b=document.createElement('button');b.id='fbout';b.type='button';b.title='Cerrar sesión';b.textContent='Salir · '+(u.displayName||u.email);b.onclick=()=>{if(confirm('¿Cerrar sesión?'))auth.signOut()};document.body.appendChild(b)}
+ if(!document.getElementById('fbout')){const b=document.createElement('button');b.id='fbout';b.type='button';b.title='Cerrar sesión';b.textContent='Salir · '+(u.displayName||u.email);b.onclick=()=>auth.signOut();document.body.appendChild(b)}
  if(!started){started=true;
   db.doc('perfiles/'+u.uid).get().then(s=>{if(!s.exists)return db.doc('perfiles/'+u.uid).set({nombre:u.displayName||'',email:u.email||'',ts:Date.now()})}).catch(()=>{});
   resolveReady()}
