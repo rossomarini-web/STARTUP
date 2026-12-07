@@ -25,6 +25,11 @@ service cloud.firestore {
         && exists(cod(request.resource.data.codigo))
         && get(cod(request.resource.data.codigo)).data.jugId == request.resource.data.jugId
         && !('uid' in get(cod(request.resource.data.codigo)).data);
+      allow update: if esUsuario(u)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['codigo', 'ts'])
+        && exists(cod(request.resource.data.codigo))
+        && get(cod(request.resource.data.codigo)).data.jugId == resource.data.jugId
+        && !('uid' in get(cod(request.resource.data.codigo)).data);
       match /reg/{r} { allow read: if esUsuario(u); }
     }
     match /pub/{j}/reg/{r} {
