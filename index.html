@@ -866,6 +866,8 @@ const isCol=c=>draft&&draft._col===c;
 
 function jProcBox(A){const seen=new Map();(A||[]).forEach(a=>{const m=S.microciclos.find(z=>z.id===a.mcId);if(!m)return;const p=String(m.proceso||'').trim();if(!p)return;const n=pnOf(m);const k=p+'#'+n;if(!seen.has(k))seen.set(k,{p,n,c:S.microciclos.filter(z=>String(z.proceso||'').trim()===p&&pnOf(z)===n).length})});if(!seen.size)return '';
 return `<h3>Procesos</h3><div style="display:flex;flex-direction:column;gap:8px">${[...seen.values()].sort((a,b)=>a.n-b.n).map(x=>`<div class="asg cur" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><b class="asgt">Proceso ${x.n}</b><span class="mute">${x.c} semana${x.c===1?'':'s'}</span><span style="flex:1"></span><button class="btn sm p" data-act="procexp" data-p="${esc(x.p)}" data-n="${x.n}">Ver / exportar Proceso ${x.n} completo</button><button class="btn sm" data-act="peopen" data-p="${esc(x.p)}" data-n="${x.n}">Editar semanas (series, reps, peso y aeróbicos)</button></div>`).join('')}</div>`}
+function edadTxt(n){if(!n||!/^\d{4}-\d{2}-\d{2}$/.test(n))return '';const [y,m,d]=n.split('-').map(Number);const t=new Date();let e=t.getFullYear()-y;if(t.getMonth()+1<m||(t.getMonth()+1===m&&t.getDate()<d))e--;return e>=0&&e<120?e+(e===1?' año':' años'):''}
+document.addEventListener('input',ev=>{if(ev.target&&ev.target.id==='jnac'){const e=document.getElementById('jedad');if(e)e.textContent=edadTxt(ev.target.value)}});
 function vJug(){
 const jShow=d=>hasPlan(d)||(d.asig||[]).length||(d.inicial||[]).length||d.uid||d.codigo||d.nac||d.lat||d.deporte||d.clubP;
 const jClub=d=>d.clubP||(d.club==='otros'?'':clubName(d.club))||'';
@@ -882,7 +884,7 @@ const o=(it.t==='r'?S.rutinas:S.aerobicos).find(z=>z.id===it.id);return `<div cl
 h+=`<div class="card"><h2>${esc(j.nombre)||'Nuevo deportista'}</h2><p class="mute" style="margin:2px 0 0">${esc([j.deporte,j.clubP||(j.club==='otros'?'':clubName(j.club))].filter(Boolean).join(' · '))}</p>
 
 <h3 style="margin:14px 0 0">Perfil</h3><div class="g2"><div><label for="jn">Apellido y nombre</label><input id="jn" data-f="nombre" value="${esc(j.nombre)}"></div>
-<div><label for="jnac">Fecha de nacimiento</label><input id="jnac" type="date" data-f="nac" value="${esc(j.nac||'')}"></div>
+<div><label for="jnac">Fecha de nacimiento <small id="jedad" class="mute" style="font-weight:600;margin-left:6px">${edadTxt(j.nac)}</small></label><input id="jnac" type="date" data-f="nac" value="${esc(j.nac||'')}"></div>
 <div><label for="jlat">Lateralidad · perfil hábil</label><select id="jlat" data-f="lat"><option value=""></option>${['Diestro','Zurdo','Ambidiestro'].map(o=>`<option ${o===j.lat?'selected':''}>${o}</option>`).join('')}</select></div>
 <div><label for="jdep">Deporte</label><input id="jdep" data-f="deporte" value="${esc(j.deporte||'')}" placeholder="Ej.: Fútbol"></div>
 <div><label for="jcp">Club al que pertenece</label><input id="jcp" data-f="clubP" value="${esc(j.clubP!=null&&j.clubP!==''?j.clubP:(j.club==='otros'?'':clubName(j.club)))}" placeholder="Ej.: Huracán F.C."></div>
