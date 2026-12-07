@@ -883,8 +883,8 @@ const chip0=(it,d,i)=>{if(it.t==='x')return `<div class="chip x"><input aria-lab
 const o=(it.t==='r'?S.rutinas:S.aerobicos).find(z=>z.id===it.id);return `<div class="chip ${it.t==='a'?'a':''}"><span>${esc(o?o.nombre:'(eliminado)')}</span><button class="x" title="Quitar" data-act="rmplan" data-d="${d}" data-i="${i}">×</button></div>`};
 h+=`<div class="card"><h2>${esc(j.nombre)||'Nuevo deportista'}</h2><p class="mute" style="margin:2px 0 0">${esc([j.deporte,j.clubP||(j.club==='otros'?'':clubName(j.club))].filter(Boolean).join(' · '))}</p>
 
-<h3 style="margin:14px 0 0">Perfil</h3><div class="g2"><div><label for="jn">Apellido y nombre</label><input id="jn" data-f="nombre" value="${esc(j.nombre)}"></div>
-<div><label for="jnac">Fecha de nacimiento <small id="jedad" class="mute" style="font-weight:600;margin-left:6px">${edadTxt(j.nac)}</small></label><input id="jnac" type="date" data-f="nac" value="${esc(j.nac||'')}"></div>
+<h3 style="margin:14px 0 0">Perfil</h3><div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))"><div><label for="jn">Apellido y nombre</label><input id="jn" data-f="nombre" value="${esc(j.nombre)}"></div>
+<div><label for="jnac">Fecha de nacimiento</label><div style="display:flex;align-items:center;gap:8px"><input id="jnac" type="date" data-f="nac" value="${esc(j.nac||'')}" style="flex:1;min-width:0"><small id="jedad" class="mute" style="white-space:nowrap;font-weight:600">${edadTxt(j.nac)}</small></div></div>
 <div><label for="jlat">Lateralidad · perfil hábil</label><select id="jlat" data-f="lat"><option value=""></option>${['Diestro','Zurdo','Ambidiestro'].map(o=>`<option ${o===j.lat?'selected':''}>${o}</option>`).join('')}</select></div>
 <div><label for="jdep">Deporte</label><input id="jdep" data-f="deporte" value="${esc(j.deporte||'')}" placeholder="Ej.: Fútbol"></div>
 <div><label for="jcp">Club al que pertenece</label><input id="jcp" data-f="clubP" value="${esc(j.clubP!=null&&j.clubP!==''?j.clubP:(j.club==='otros'?'':clubName(j.club)))}" placeholder="Ej.: Huracán F.C."></div>
