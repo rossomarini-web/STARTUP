@@ -23,7 +23,8 @@ const msg=e=>ERR[e&&e.code]||('No se pudo completar ('+(e&&e.code||'error')+').'
 const css=`#fbl{position:fixed;inset:0;z-index:9999;background:#141416;display:flex;align-items:flex-start;justify-content:center;padding:44px 26px 28px;overflow:auto;font-family:Inter,Barlow,system-ui,sans-serif;color:#fff}
 #fbl .bx{width:100%;max-width:340px;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:100%}
 #fbl .lg{width:96px;height:96px;display:block}
-#fbl h1{font:400 clamp(24px,8.4vw,32px)/1.2 Anton,Impact,'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;margin:46px 0 0;color:#fff}
+#fbl .brand{margin-top:16px;font:600 11px/1.3 Inter,Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+#fbl h1{font:400 clamp(24px,8.4vw,32px)/1.2 Anton,Impact,'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;margin:36px 0 0;color:#fff}
 #fbl h1 span{color:#e3203f}
 #fbl .rl{width:36px;height:3px;background:#e3203f;margin:14px auto 0}
 #fbl p{margin:16px 0 0;color:rgba(255,255,255,.6);font-size:13.5px;line-height:1.4}
@@ -54,7 +55,7 @@ function bindInst(el){const b=el.querySelector('#fbinst');if(!b)return;b.onclick
 function box(){let el=document.getElementById('fbl');if(!el){el=document.createElement('div');el.id='fbl';document.body.appendChild(el)}return el}
 function draw(err,ok){const el=box();
  const t=mode==='up'?'Crear cuenta':mode==='rs'?'Recuperar contraseña':'Ingresar';
- el.innerHTML=`<div class="bx"><svg class="lg" viewBox="0 0 100 100" role="img" aria-label="TM"><rect width="100" height="100" rx="22" fill="#fff"/><path d="M12 24h34v10H34v42H24V34H12z" fill="#c8102e"/><polygon points="51,24 61,24 69.5,47 78,24 88,24 69.5,66" fill="#c8102e"/><rect x="78" y="24" width="10" height="52" fill="#c8102e"/><rect x="51" y="24" width="10" height="52" fill="#141416"/></svg><h1>Sé cada día <span>mejor</span></h1><div class="rl"></div>${mode==='up'?'<p>Creá tu cuenta con tu mail. Después ingresás el código que te pasó tu preparador físico.</p>':mode==='rs'?'<p>Te mandamos un mail para crear una contraseña nueva.</p>':''}
+ el.innerHTML=`<div class="bx"><svg class="lg" viewBox="0 0 100 100" role="img" aria-label="TM"><rect width="100" height="100" rx="22" fill="#fff"/><path d="M12 24h34v10H34v42H24V34H12z" fill="#c8102e"/><polygon points="51,24 61,24 69.5,47 78,24 88,24 69.5,66" fill="#c8102e"/><rect x="78" y="24" width="10" height="52" fill="#c8102e"/><rect x="51" y="24" width="10" height="52" fill="#141416"/></svg><div class="brand">TRABAJOS INDIVIDUALIZADOS - TOMAS MARINI</div><h1>Sé cada día <span>mejor</span></h1><div class="rl"></div>${mode==='up'?'<p>Creá tu cuenta con tu mail. Después ingresás el código que te pasó tu preparador físico.</p>':mode==='rs'?'<p>Te mandamos un mail para crear una contraseña nueva.</p>':''}
  <form id="fbf" novalidate>${mode==='up'?`<label for="fbn">Nombre y apellido</label><input id="fbn" autocomplete="name" required>`:''}
  <label for="fbe">Email</label><input id="fbe" name="email" type="email" autocomplete="username" inputmode="email" required>
  ${mode!=='rs'?`<label for="fbp">Contraseña</label><div class="pw"><input id="fbp" name="password" type="password" autocomplete="${mode==='up'?'new-password':'current-password'}" minlength="6" required><button type="button" class="eye" id="fbeye" aria-label="Mostrar contraseña" aria-pressed="false">Ver</button></div><label class="chk"><input type="checkbox" id="fbkeep" checked> Mantener la sesión iniciada</label>`:''}
