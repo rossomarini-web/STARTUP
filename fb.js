@@ -23,7 +23,7 @@ const msg=e=>ERR[e&&e.code]||('No se pudo completar ('+(e&&e.code||'error')+').'
 const css=`#fbl{position:fixed;inset:0;z-index:9999;background:#141416;display:flex;align-items:flex-start;justify-content:center;padding:44px 26px 28px;overflow:auto;font-family:Inter,Barlow,system-ui,sans-serif;color:#fff}
 #fbl .bx{width:100%;max-width:340px;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:100%}
 #fbl .lg{width:96px;height:96px;display:block}
-#fbl .brand{margin-top:16px;font:600 9.5px/1.3 Inter,Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+#fbl .brand{margin-top:16px;font:600 8.5px/1.3 Inter,Barlow,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 #fbl h1{font:400 clamp(24px,8.4vw,32px)/1.2 Anton,Impact,'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;margin:36px 0 0;color:#fff}
 #fbl h1 span{color:#e3203f}
 #fbl .rl{width:36px;height:3px;background:#e3203f;margin:14px auto 0}
