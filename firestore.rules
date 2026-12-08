@@ -41,5 +41,18 @@ service cloud.firestore {
       match /{sub}/{d} { allow read, write: if esUsuario(u); }
     }
     match /perfiles/{u} { allow read, write: if esUsuario(u); }
+    match /vid/{v} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.jugId == get(/databases/$(database)/documents/asig/$(request.auth.uid)).data.jugId;
+    }
+    match /vidc/{c} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.d is string
+        && request.resource.data.d.size() <= 900000;
+    }
   }
 }
