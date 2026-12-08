@@ -871,14 +871,15 @@ return `<h3>Procesos</h3><div style="display:flex;flex-direction:column;gap:8px"
 function edadTxt(n){if(!n||!/^\d{4}-\d{2}-\d{2}$/.test(n))return '';const [y,m,d]=n.split('-').map(Number);const t=new Date();let e=t.getFullYear()-y;if(t.getMonth()+1<m||(t.getMonth()+1===m&&t.getDate()<d))e--;return e>=0&&e<120?e+(e===1?' año':' años'):''}
 document.addEventListener('input',ev=>{if(ev.target&&ev.target.id==='jnac'){const e=document.getElementById('jedad');if(e)e.textContent=edadTxt(ev.target.value)}});
 
+const FTP=(()=>{const V=[[1,19],[2,18],[3,17],[4,16],[5,16],[6,15.5]];return {nombre:'Fartlek progresivo · media intensidad',tipo:'intermitente',jug:'',intensidad:'Media',series:'',reps:'',trabajo:'',pausa:'',pausaSerie:'',dist:'',seg:'',pct:'',
+ib:[{nombre:'Fartlek progresivo',pausa:'',tramos:V.map(([n,v])=>({min:String(n+1),trab:n+"'",pausa:"1' trote/caminata",mts:String(Math.round(v/3.6*60*n))}))},{nombre:'Vuelta a la calma',pausa:'',tramos:[{min:'3',trab:"3' trote suave",pausa:'',mts:''}]}],
+notas:"Día de media intensidad. Fartlek progresivo con 1' de trote o caminata entre cada tramo:\n• 1' a 19 km/h (3'09\" el km)\n• 2' a 18 km/h (3'20\" el km)\n• 3' a 17 km/h (3'32\" el km)\n• 4' a 16 km/h (3'45\" el km)\n• 5' a 16 km/h (3'45\" el km)\n• 6' a 15,5 km/h (3'52\" el km)\nAl final, 3' de trote suave a muy baja intensidad. 30' totales."}})();
 const SEEDS=[{id:'fartlek-mi-dia3',run:async()=>{
-const FT={nombre:'Fartlek media intensidad',tipo:'intermitente',jug:'',intensidad:'Media',series:'',reps:'',trabajo:'',pausa:'',pausaSerie:'',dist:'',seg:'',pct:'',
-ib:[{nombre:'Fartlek',pausa:'',tramos:[1,2,3,4,5,6].map(n=>({min:String(n+1),trab:n+"'",pausa:"1' trote/caminata",mts:String(Math.round(19/3.6*60*n))}))},{nombre:'Vuelta a la calma',pausa:'',tramos:[{min:'3',trab:"3' trote suave",pausa:'',mts:''}]}],
-notas:"Día de media intensidad. Tramos rápidos a 19 km/h (ritmo 3'09\" el km) con 1' de trote o caminata entre cada uno: 1'x1' / 2'x1' / 3'x1' / 4'x1' / 5'x1' / 6'x1'. Al final, 3' de trote suave a muy baja intensidad. 30' totales."};
+const FT=FTP;
 await db.doc('aerobicos/std-fartlek-mi').set(FT,{merge:true});
 const src=await db.doc('aerobicos/xmx6wino7vcxfd').get();
 if(src.exists){const d={...(src.data()||{}),altId:'std-fartlek-mi'};await db.doc('aerobicos/std-bi-dia3').set(JSON.parse(JSON.stringify(d)));
-const t=await db.doc('microciclos/tpl-aer-3').get();if(t.exists){const td=t.data()||{};const p=JSON.parse(JSON.stringify(td.plan||{}));p.d2=(p.d2||[]).map(x=>x&&x.t==='a'&&x.id==='xmx6wino7vcxfd'?{...x,id:'std-bi-dia3'}:x);await db.doc('microciclos/tpl-aer-3').set({plan:p,objetivo:'Aeróbico 1: intermitente · Aeróbico 2: potencia aeróbica · Aeróbico 3: bajo impacto (opción 2: fartlek de media intensidad)'},{merge:true})}}}}];
+const t=await db.doc('microciclos/tpl-aer-3').get();if(t.exists){const td=t.data()||{};const p=JSON.parse(JSON.stringify(td.plan||{}));p.d2=(p.d2||[]).map(x=>x&&x.t==='a'&&x.id==='xmx6wino7vcxfd'?{...x,id:'std-bi-dia3'}:x);await db.doc('microciclos/tpl-aer-3').set({plan:p,objetivo:'Aeróbico 1: intermitente · Aeróbico 2: potencia aeróbica · Aeróbico 3: bajo impacto (opción 2: fartlek de media intensidad)'},{merge:true})}}}},{id:'fartlek-prog',run:async()=>{await db.doc('aerobicos/std-fartlek-mi').set(FTP)}}];
 async function runSeeds(){if(!db||!window.FB_APP)return;let done=[];try{const c=await db.doc('config/seeds').get();done=c.exists&&(c.data()||{}).done||[]}catch(e){return}
 for(const sd of SEEDS){if(done.includes(sd.id))continue;await sd.run();done=[...done,sd.id];await db.doc('config/seeds').set({done},{merge:true});toast('Estructuras estándar actualizadas.')}}
 function vJug(){
