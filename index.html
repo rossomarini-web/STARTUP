@@ -870,6 +870,17 @@ function jProcBox(A){const seen=new Map();(A||[]).forEach(a=>{const m=S.microcic
 return `<h3>Procesos</h3><div style="display:flex;flex-direction:column;gap:8px">${[...seen.values()].sort((a,b)=>a.n-b.n).map(x=>`<div class="asg cur" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><b class="asgt">Proceso ${x.n}</b><span class="mute">${x.c} semana${x.c===1?'':'s'}</span><span style="flex:1"></span><button class="btn sm p" data-act="procexp" data-p="${esc(x.p)}" data-n="${x.n}">Ver / exportar Proceso ${x.n} completo</button><button class="btn sm" data-act="peopen" data-p="${esc(x.p)}" data-n="${x.n}">Editar semanas (series, reps, peso y aeróbicos)</button></div>`).join('')}</div>`}
 function edadTxt(n){if(!n||!/^\d{4}-\d{2}-\d{2}$/.test(n))return '';const [y,m,d]=n.split('-').map(Number);const t=new Date();let e=t.getFullYear()-y;if(t.getMonth()+1<m||(t.getMonth()+1===m&&t.getDate()<d))e--;return e>=0&&e<120?e+(e===1?' año':' años'):''}
 document.addEventListener('input',ev=>{if(ev.target&&ev.target.id==='jnac'){const e=document.getElementById('jedad');if(e)e.textContent=edadTxt(ev.target.value)}});
+
+const SEEDS=[{id:'fartlek-mi-dia3',run:async()=>{
+const FT={nombre:'Fartlek media intensidad',tipo:'intermitente',jug:'',intensidad:'Media',series:'',reps:'',trabajo:'',pausa:'',pausaSerie:'',dist:'',seg:'',pct:'',
+ib:[{nombre:'Fartlek',pausa:'',tramos:[1,2,3,4,5,6].map(n=>({min:String(n+1),trab:n+"'",pausa:"1' trote/caminata",mts:String(Math.round(19/3.6*60*n))}))},{nombre:'Vuelta a la calma',pausa:'',tramos:[{min:'3',trab:"3' trote suave",pausa:'',mts:''}]}],
+notas:"Día de media intensidad. Tramos rápidos a 19 km/h (ritmo 3'09\" el km) con 1' de trote o caminata entre cada uno: 1'x1' / 2'x1' / 3'x1' / 4'x1' / 5'x1' / 6'x1'. Al final, 3' de trote suave a muy baja intensidad. 30' totales."};
+await db.doc('aerobicos/std-fartlek-mi').set(FT,{merge:true});
+const src=await db.doc('aerobicos/xmx6wino7vcxfd').get();
+if(src.exists){const d={...(src.data()||{}),altId:'std-fartlek-mi'};await db.doc('aerobicos/std-bi-dia3').set(JSON.parse(JSON.stringify(d)));
+const t=await db.doc('microciclos/tpl-aer-3').get();if(t.exists){const td=t.data()||{};const p=JSON.parse(JSON.stringify(td.plan||{}));p.d2=(p.d2||[]).map(x=>x&&x.t==='a'&&x.id==='xmx6wino7vcxfd'?{...x,id:'std-bi-dia3'}:x);await db.doc('microciclos/tpl-aer-3').set({plan:p,objetivo:'Aeróbico 1: intermitente · Aeróbico 2: potencia aeróbica · Aeróbico 3: bajo impacto (opción 2: fartlek de media intensidad)'},{merge:true})}}}}];
+async function runSeeds(){if(!db||!window.FB_APP)return;let done=[];try{const c=await db.doc('config/seeds').get();done=c.exists&&(c.data()||{}).done||[]}catch(e){return}
+for(const sd of SEEDS){if(done.includes(sd.id))continue;await sd.run();done=[...done,sd.id];await db.doc('config/seeds').set({done},{merge:true});toast('Estructuras estándar actualizadas.')}}
 function vJug(){
 const jShow=d=>hasPlan(d)||(d.asig||[]).length||(d.inicial||[]).length||d.uid||d.codigo||d.nac||d.lat||d.deporte||d.clubP;
 const jClub=d=>d.clubP||(d.club==='otros'?'':clubName(d.club))||'';
@@ -1672,7 +1683,7 @@ db.collection('planteles').onSnapshot(s=>{const o={};s.docs.forEach(d=>{o[d.id]=
 db.collection('registros').onSnapshot(s=>{S.registros=s.docs.map(d=>({id:d.id,...d.data()}));if(!s.metadata.fromCache)LNK.regsOk=true;schedSync();mergeResp();render()},e=>toast('No se pudo leer el historial ('+e.code+').'));
 for(const c of ['jugadores','rutinas','aerobicos','ejercicios','protocolos','microciclos'])db.collection(c).onSnapshot(s=>{S[c]=s.docs.map(ref);if(c==='jugadores'){if(!s.metadata.fromCache)LNK.jugOk=true;onJugSnap()}if(!s.metadata.fromCache){loaded=true;clearTimeout(tm);banner('')}
 if(draft&&draft._col===c&&!draft._new&&!S[c].some(z=>z.id===draft.id))draft=null;render()},e=>banner('No se pudieron leer los datos ('+e.code+').'));
-coachLinks();
+coachLinks();setTimeout(()=>runSeeds().catch(e=>console.warn('seeds',e)),4000);
 db.doc('config/general').onSnapshot(s=>{if(s.exists){CFG={...CFG,...s.data()};render()}},()=>{});
 })();
 }
