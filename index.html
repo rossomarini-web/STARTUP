@@ -455,7 +455,7 @@ window.topView=function(d){const SK='#e2b08c',SH='#c8102e',HR='#2b1d16';const f=
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -22 200 158"><rect x="0" y="-22" width="200" height="158" fill="#f4f2ef"/>${cone}`+seq.map((g,i)=>`<g opacity="${i?0:1}"><animate attributeName="opacity" dur="${DUR}s" repeatCount="indefinite" calcMode="discrete" keyTimes="${kt}" values="${Array.from({length:M+1},(_,k)=>k===i?1:0).join(';')}"/>${g}</g>`).join('')+`<text x="100" y="128" text-anchor="middle" font-size="8" font-family="Arial" fill="#888">vista desde arriba${d.kind==='thor'?'':' · adelante ↓'}</text></svg>`};
 
 // vistas desde arriba con trayectoria: escalera de coordinación y cambio de dirección con flechas
-window.pathTop=function(d){const SK='#e2b08c',SH='#c8102e',HR='#2b1d16',f=n=>(+n).toFixed(1);let base='',fr=[];const N=d.kind==='ladder'?40:36;
+window.pathTop=function(d){const SK='#e2b08c',SH='#c8102e',HR='#2b1d16',f=n=>(+n).toFixed(1);let base='',fr=[];const N=d.kind==='ladder'?40:d.kind==='laddercod'?48:36;
  const man=(x,y,ang,ph,fx)=>{const c=Math.cos(ang),s=Math.sin(ang);const R=(dx,dy)=>[x+dx*c-dy*s,y+dx*s+dy*c];const fl=fx||[R(-5,6+Math.sin(ph)*7),R(5,6-Math.sin(ph)*7)];
   let g=fl.map(p=>`<ellipse cx="${f(p[0])}" cy="${f(p[1])}" rx="2.6" ry="4.2" transform="rotate(${f(ang*180/Math.PI)} ${f(p[0])} ${f(p[1])})" fill="#151518"/>`).join('');
   const sL=R(-11,0),sR=R(11,0),hL=R(-14,-6-Math.sin(ph)*6),hR=R(14,-6+Math.sin(ph)*6);
@@ -465,6 +465,16 @@ window.pathTop=function(d){const SK='#e2b08c',SH='#c8102e',HR='#2b1d16',f=n=>(+n
   for(let i=0;i<=n;i++)base+=`<line x1="${X0-13}" y1="${top+step*i}" x2="${X0+13}" y2="${top+step*i}" stroke="#e0b000" stroke-width="2"/>`;
   for(let i=0;i<N;i++){const u=i/N,y=top+step*n+8-u*(step*n+16);const ph=u*n*Math.PI;const cell=Math.floor((top+step*n-y)/step);
    const yb=top+step*n-step*(Math.max(0,cell)+.5);const fy=[yb+(i%2?3:-3),yb+(i%2?-3:3)];fr.push(man(X0,y,0,ph,[[X0-5,Math.min(fy[0],y+8)],[X0+5,Math.min(fy[1],y+8)]]))}}
+ else if(d.kind==='laddercod'){const X0=70,top=44,step=18,n=4,ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;base+=`<line x1="${X0-12}" y1="${top}" x2="${X0-12}" y2="${top+step*n}" stroke="#e0b000" stroke-width="2.5"/><line x1="${X0+12}" y1="${top}" x2="${X0+12}" y2="${top+step*n}" stroke="#e0b000" stroke-width="2.5"/>`;
+  for(let i=0;i<=n;i++)base+=`<line x1="${X0-12}" y1="${top+step*i}" x2="${X0+12}" y2="${top+step*i}" stroke="#e0b000" stroke-width="2"/>`;
+  const C=[X0,14];base+=`<path d="M${C[0]-6} ${C[1]+8}L${C[0]} ${C[1]-6}L${C[0]+6} ${C[1]+8}Z" fill="#f08a00"/><path d="M${C[0]+4} ${C[1]+8}L${C[0]+92} ${C[1]+96}" stroke="#c8102e" stroke-width="2.4" stroke-dasharray="5 4" fill="none"/><path d="M${C[0]+98} ${C[1]+102}l-11 -2l7 -8z" fill="#c8102e"/>`+
+   `<text x="${X0+18}" y="${top+40}" font-size="7" font-family="Arial" fill="#888">escalera</text><text x="${C[0]+12}" y="${C[1]+2}" font-size="7" font-family="Arial" fill="#888">frena y corta</text><text x="${C[0]+60}" y="${C[1]+58}" font-size="8" font-family="Arial" font-weight="700" fill="#c8102e">sale 45°</text>`;
+  for(let i=0;i<N;i++){const u=i/N;let x=X0,y,ang=0,ph=0,fx=null;
+   if(u<.5){const v=u/.5;y=top+step*n+10-v*(step*n+10);ph=v*n*2*Math.PI;const yb=Math.max(top,top+step*n-step*(Math.floor((top+step*n-y)/step)+.5));fx=[[X0-5,Math.min(yb+(i%2?3:-3),y+8)],[X0+5,Math.min(yb+(i%2?-3:3),y+8)]]}
+   else if(u<.62){const v=ease((u-.5)/.12);y=top-v*(top-C[1]-14);ph=0}
+   else if(u<.7){y=C[1]+14;ph=0;ang=Math.PI*3/4*0+0}
+   else{const v=(u-.7)/.3;ang=Math.PI*3/4;x=X0+v*86;y=C[1]+14+v*86;ph=v*18}
+   fr.push(man(x,y,ang,ph,fx))}}
  else if(d.kind==='turn'||d.kind==='cross'){const T=d.kind==='turn',ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;const X0=T?100:62,Y0=T?112:66;
   if(T){base+=`<path d="M100 96V4" stroke="#c8102e" stroke-width="2.4" stroke-dasharray="5 4" fill="none"/><path d="M100 -6l-6 11h12z" fill="#c8102e"/><path d="M122 116A22 22 0 0 0 122 88" fill="none" stroke="#555" stroke-width="2"/><path d="M122 84l-5 8h10z" fill="#555"/>`+
    `<text x="128" y="118" font-size="7" font-family="Arial" fill="#888">de espaldas</text><text x="128" y="94" font-size="7" font-family="Arial" fill="#888">gira</text><text x="106" y="20" font-size="8" font-family="Arial" font-weight="700" fill="#c8102e">sale</text>`}
@@ -604,18 +614,18 @@ else if(ex.gait){// carrera de costado: pies apoyados fijos, el pie que avanza h
  const G=ex.gait,R=Math.PI/180,v=a=>[Math.sin(a*R),Math.cos(a*R)],ad=(a,b,k)=>[a[0]+b[0]*k,a[1]+b[1]*k];const fr=[];
  const S0=G.start||{};const FY=125-(S0.boxH||0);let F={f1:[S0.f?S0.f[0]:G.x0,FY],f2:[S0.f?S0.f[1]:G.x0,FY]},P0={x:S0.px!=null?S0.px:G.x0,y:S0.py||74,lean:S0.lean||0,amp:0,fl:S0.fl!=null?S0.fl:10,a:S0.a||null},sw=S0.first||'f1';
  const mk=(px,py,lean,f1,f2,a1,a2,fl,lab)=>{const p=[px,py],td=[Math.sin(lean*R),-Math.cos(lean*R)],n=ad(p,td,Ls.tr),h=ad(n,td,10);const J={p,n,h,lab};
-  ['1','2'].forEach(s=>{const [k,f]=ik(p,s==='1'?f1:f2,Ls.th,Ls.sh,kS(s));J['k'+s]=k;J['f'+s]=f;const a=s==='1'?a1:a2,e=ad(n,v(a),Ls.ua);J['e'+s]=e;J['w'+s]=ad(e,v(a+fl),Ls.fa)});return J};
+  ['1','2'].forEach(s=>{const tg=s==='1'?f1:f2;let [k,f]=ik(p,tg,Ls.th,Ls.sh,1);const [k2]=ik(p,tg,Ls.th,Ls.sh,-1);if(k2[0]>k[0])k=k2;J['k'+s]=k;J['f'+s]=f;const a=s==='1'?a1:a2,e=ad(n,v(a),Ls.ua);J['e'+s]=e;J['w'+s]=ad(e,v(a+fl),Ls.fa)});return J};
  for(let i=0;i<(G.hold0||8);i++)fr.push(mk(P0.x,P0.y,P0.lean,F.f1,F.f2,P0.a?P0.a[0]:0,P0.a?P0.a[1]:0,P0.fl,S0.t||G.steps[0].t));
  let gone=false;const BALL=(J,st,u)=>{if(gone){J.ballDx=600;J.ballUp=.001}else if(st.thr){J.ballDx=u*st.thr;J.ballUp=Math.sin(Math.PI*u)*6+.001}return J};
  G.steps.forEach(st=>{if(st.still){const P1={x:P0.x+(st.dx||0),y:st.py,lean:st.lean,amp:st.amp||0,fl:st.fl!=null?st.fl:10,a:st.a||null};const n=st.n||8;
    for(let j=1;j<=n;j++){const u=j/n,t=ease(u),A0=P0.a||[0,0],A1=P1.a||[0,0];let px=P0.x+(P1.x-P0.x)*t,py=P0.y+(P1.y-P0.y)*t;let f1=F.f1,f2=F.f2;
-    if(st.jump){const o=st.jump*Math.sin(Math.PI*u),dxf=(st.dx||0)*t;py-=o;f1=[F.f1[0]+dxf,F.f1[1]-o];f2=[F.f2[0]+dxf,F.f2[1]-o]}
+    if(st.jump){const o=st.jump*Math.sin(Math.PI*u),dxf=(st.dx||0)*t,ty=st.toY!=null?st.toY:null,yb=k=>ty==null?F[k][1]:F[k][1]+(ty-F[k][1])*t;py-=o;f1=[F.f1[0]+dxf,yb('f1')-o];f2=[F.f2[0]+dxf,yb('f2')-o]}
     if(st.drop!=null){const dd=st.drop*t,yy=k=>F[k][1]+(125-F[k][1])*u*u-6*Math.sin(Math.PI*Math.min(1,u*1.6));f1=[F.f1[0]+dd,yy('f1')];f2=[F.f2[0]+dd,yy('f2')];
      if(st.dropLift){const tg=[px-8,125-22];const k=st.dropLift;const q=k==='f1'?f1:f2;const w=Math.max(0,(u-.5)/.5);const r=[q[0]+(tg[0]-q[0])*w,q[1]+(tg[1]-q[1])*w];if(k==='f1')f1=r;else f2=r}}
     if(st.lift){const lf=st.lift===true?sw:st.lift,tg=[px-8,125-22*t];if(lf==='f1')f1=[F.f1[0]+(tg[0]-F.f1[0])*t,tg[1]];else f2=[F.f2[0]+(tg[0]-F.f2[0])*t,tg[1]]}
     fr.push(BALL(mk(px,py,P0.lean+(P1.lean-P0.lean)*t,f1,f2,A0[0]+(A1[0]-A0[0])*t,A0[1]+(A1[1]-A0[1])*t,P0.fl+(P1.fl-P0.fl)*t,st.t),st,u))}
    if(st.lift){const lf=st.lift===true?sw:st.lift;const J=fr[fr.length-1];F[lf]=J[lf].slice();F.__lift=lf}
-   if(st.jump&&st.dx){F.f1=[F.f1[0]+st.dx,F.f1[1]];F.f2=[F.f2[0]+st.dx,F.f2[1]]}
+   if(st.jump){const ty=st.toY!=null?st.toY:null;F.f1=[F.f1[0]+(st.dx||0),ty==null?F.f1[1]:ty];F.f2=[F.f2[0]+(st.dx||0),ty==null?F.f2[1]:ty]}
    if(st.drop!=null){const J=fr[fr.length-1];F.f1=J.f1.slice();F.f2=J.f2.slice();if(!st.dropLift){F.f1[1]=125;F.f2[1]=125}}
    if(st.thr)gone=true;P0=P1;return}
   if(st.sw)sw=st.sw;
