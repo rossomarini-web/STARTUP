@@ -501,7 +501,7 @@ const TOES=J=>{if(ex.front||ex.top||ex.back||ex.topFace||ex.calf||ex.jlAll)retur
   else K['sw'+s]=[sd[0]/sl*.35,sd[1]/sl*.35+1].map((v,i,a)=>v/Math.hypot(a[0],a[1]))});return K};
 if(!ex.a||!A){if(ex.rel&&ex.rel.b){const Y=Object.assign({},B);for(const k in ex.rel.b)Y[k]=[B.p[0]+ex.rel.b[k][0],B.p[1]+ex.rel.b[k][1]];B=Y}let J=B;if(ex.front){J=Object.assign({},B);const tx=B.n[0]-B.p[0],ty=B.n[1]-B.p[1],tl=Math.hypot(tx,ty)||1,nx=-ty/tl,ny=tx/tl;[['1',10.5],['2',-10.5]].forEach(([s,d])=>{J['e'+s]=[B['e'+s][0]+nx*d,B['e'+s][1]+ny*d];J['w'+s]=[B['w'+s][0]+nx*d,B['w'+s][1]+ny*d]})}
  J=TOES(J);return head+under.map(e=>equip(e,J,false)).join('')+(ex.top?window.humanFigFront(J,0,1):ex.front?window.humanFigFront(J):fig(J,false))+over.map(e=>equip(e,J,false)).join('')+'</svg>'}
-if(ex.still||ex.cat==='Movilidad'||ex.cat==='Foam roll'){// estático: posición inicial en gris, final en color y flecha del recorrido
+if(ex.still||ex.cat==='Movilidad'||ex.cat==='Foam roll'||ex.cat==='Máquina isoinercial'){// estático: posición inicial en gris, final en color y flecha del recorrido
  const mk='<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c8102e"/></marker></defs>';
  const Bt=TOES(B),At=TOES(A);return head.replace('>','>'+mk)+under.map(e=>equip(e,e.on==='a'?A:B,false)).join('')+fig(At,true)+fig(Bt,false)+over.map(e=>equip(e,Bt,false)).join('')+(ex.mv&&typeof arrow==='function'?arrow(A,B,ex.mv):'')+'</svg>'}
 const D=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);const mx=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
