@@ -1228,7 +1228,7 @@ function evoBlock(L,ctx,o){const by=evoDays(L);const ids=Object.keys(by);if(!ids
 const cur=o?o.sel:hf.ex;const sel=ids.includes(cur)?cur:ids[0];const nm=id=>{const e=exById(id);if(e)return e.nombre;for(const r of L){if(r.snap.exn&&r.snap.exn[id])return r.snap.exn[id].nombre}return id};
 const wks=by[sel];const DN=['Lu','Ma','Mi','Ju','Vi','Sá','Do'];const pts=[];wks.forEach((w,wi)=>{const wm=Math.max(...w.days.map(d=>d.v));w.days.forEach(d=>pts.push({...d,wi,wmax:d.v===wm}))});
 const gmax=Math.max(...pts.map(p=>p.v));const gi=pts.findIndex(p=>p.v===gmax);
-const gap=22,step=42,l=50,rr=14,t=36,b=52,H=300;let x=l+step/2;const xs=[],bands=[];wks.forEach((w,wi)=>{const x0=x-step/2;w.days.forEach(()=>{xs.push(x);x+=step});bands.push([x0,x-step/2]);x+=gap});const W=Math.max(420,x-gap-step/2+rr);
+const gap=22,step=42,l=50,rr=14,t=36,b=52,H=300;const MB=78;let x=l;const xs=[],bands=[];wks.forEach((w,wi)=>{const bw=Math.max(MB,w.days.length*step),x0=x,off=(bw-w.days.length*step)/2;w.days.forEach((d,di)=>xs.push(x0+off+step/2+di*step));bands.push([x0,x0+bw]);x=x0+bw+gap});const W=Math.max(420,x-gap+rr);
 const vs=pts.map(p=>p.v);let mn=Math.min(...vs),mx=gmax;if(mn===mx){mn-=5;mx+=5}const pad=(mx-mn)*.15;mn-=pad;mx+=pad;const Y=v=>t+(H-t-b)*(1-(v-mn)/(mx-mn));
 const ticks=[0,.25,.5,.75,1].map(f=>mn+(mx-mn)*f);const C='#c8102e',CW='#ee7a14',CG='#1d7a3a';
 let g=`<text x="${l-6}" y="${t-24}" font-size="12" text-anchor="end" fill="#888">kg</text>`+ticks.map(v=>`<line x1="${l}" x2="${W-rr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e6e2dc"/><text x="${l-6}" y="${Y(v)+4}" font-size="13" text-anchor="end" fill="#888">${Math.round(v)}</text>`).join('');
