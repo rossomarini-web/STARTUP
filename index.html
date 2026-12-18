@@ -1398,7 +1398,9 @@ const all=[];
 if(all.length){const h2=v.querySelector('.card h2');if(h2&&!v.querySelector('.jsecbar')){const r=document.createElement('div');r.className='jsecbar row';r.style.margin='4px 0 6px';r.innerHTML='<button class="btn sm" type="button" data-jsa="1">Abrir todo</button><button class="btn sm" type="button" data-jsa="0">Cerrar todo</button>';h2.after(r);
  r.addEventListener('click',e=>{const b=e.target.closest('[data-jsa]');if(!b)return;const o=b.dataset.jsa==='1';v.querySelectorAll('details.jsec').forEach(d=>{d.open=o;st[d.dataset.k]=o});save()})}}}
 setTimeout(()=>{render=(f=>function(){const r=f.apply(this,arguments);try{jSecWrap()}catch(e){console.error(e)}return r})(render)},0);
-function render(){if(PMODE)return pRender();if(mvSel&&(!draft||draft.id!==mvSel.id))mvSel=null;
+function pErrBox(e){const v=document.getElementById('view');if(!v)return;const m=String(e&&(e.stack||e.message)||e).split('\n').slice(0,3).join(' | ');v.innerHTML=`<div class="card" style="margin:16px 0;border-color:#c8102e"><b style="color:#c8102e">No se pudo mostrar esta pantalla.</b><p>Tocá el botón para volver al inicio. Si vuelve a pasar, mandale una captura de este mensaje a tu preparador.</p><p class="note" style="word-break:break-word;font-family:monospace;font-size:11.5px">${String(m).replace(/[<>&]/g,'')}</p><button class="btn" data-act="perrhome">Volver al inicio</button></div>`}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-act="perrhome"]');if(t){try{P.tab='sem';P.v={s:'weeks'};render();window.scrollTo(0,0)}catch(x){location.reload()}}},true);
+function render(){if(PMODE){try{return pRender()}catch(e){console.error(e);pErrBox(e);return}}if(mvSel&&(!draft||draft.id!==mvSel.id))mvSel=null;
 document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===tab));
 $('#sub').textContent='Todos los clubes · Parte inicial, rutinas, trabajos aeróbicos y planificación semanal, listos para exportar y enviar.';
 const v=$('#view');
