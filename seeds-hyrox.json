@@ -1,0 +1,1974 @@
+[
+{
+"id": "std-hxia-s1",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "h-skierg",
+"reps": "250 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "H 106 kg / M 71 kg (70 % Open, con trineo)",
+"ejId": "b-sled",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "H 72 kg / M 55 kg (70 % Open, con trineo)",
+"ejId": "h-sledpull",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Técnica: pecho al piso y salto con los dos pies",
+"reps": "10 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 2' de pausa entre vueltas.",
+"vueltas": "X3 vueltas"
+},
+{
+"items": [
+{
+"carga": "70 % 1RM",
+"ejId": "b-sent",
+"reps": "6"
+},
+{
+"carga": "RIR 2 (2 repeticiones en reserva)",
+"ejId": "b-rdl",
+"reps": "8"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-bulg",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxia",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio A · S1",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, los trineos y las estaciones de fuerza son las que más minutos agregan (Rappelt et al., 2026): se progresa hasta el peso Open y se suma fuerza base de piernas. SEMANA: Bloque principal tipo competencia. Trineos al 70 % del peso Open. Registrar el tiempo de cada vuelta. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Open)",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxia-s2",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "h-skierg",
+"reps": "300 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "H 122 kg / M 82 kg (80 % Open)",
+"ejId": "b-sled",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "H 82 kg / M 62 kg (80 % Open)",
+"ejId": "h-sledpull",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Técnica: pecho al piso y salto con los dos pies",
+"reps": "15 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1'30\" de pausa entre vueltas.",
+"vueltas": "X4 vueltas"
+},
+{
+"items": [
+{
+"carga": "75 % 1RM",
+"ejId": "b-sent",
+"reps": "6"
+},
+{
+"carga": "RIR 2 (2 repeticiones en reserva)",
+"ejId": "b-rdl",
+"reps": "8"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-bulg",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxia",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio A · S2",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, los trineos y las estaciones de fuerza son las que más minutos agregan (Rappelt et al., 2026): se progresa hasta el peso Open y se suma fuerza base de piernas. SEMANA: Más vueltas y menos pausa. Trineos al 80 % del peso Open. Mantener el mismo ritmo de carrera en todas las vueltas. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Open)",
+"sem": 2,
+"std": true
+},
+{
+"id": "std-hxia-s3",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "88-92 % FCmáx, ritmo constante",
+"ejId": "h-skierg",
+"reps": "300 m"
+},
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "H 152 kg / M 102 kg (peso Open)",
+"ejId": "b-sled",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "H 103 kg / M 78 kg (peso Open)",
+"ejId": "h-sledpull",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Técnica: pecho al piso y salto con los dos pies",
+"reps": "20 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1' de pausa entre vueltas.",
+"vueltas": "X4 vueltas"
+},
+{
+"items": [
+{
+"carga": "80 % 1RM",
+"ejId": "b-sent",
+"reps": "5"
+},
+{
+"carga": "RIR 2 (2 repeticiones en reserva)",
+"ejId": "b-rdl",
+"reps": "8"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-bulg",
+"reps": "6+6"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxia",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio A · S3",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, los trineos y las estaciones de fuerza son las que más minutos agregan (Rappelt et al., 2026): se progresa hasta el peso Open y se suma fuerza base de piernas. SEMANA: Semana de mayor carga: peso Open completo en los trineos y vueltas más largas. Pausa de 1'. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Open)",
+"sem": 3,
+"std": true
+},
+{
+"id": "std-hxia-s4",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "90-95 % FCmáx, ritmo de competencia",
+"ejId": "h-skierg",
+"reps": "500 m"
+},
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "H 152 kg / M 102 kg (peso Open)",
+"ejId": "b-sled",
+"reps": "50 m (4 × 12,5 m)"
+},
+{
+"carga": "H 103 kg / M 78 kg (peso Open)",
+"ejId": "h-sledpull",
+"reps": "50 m (4 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Técnica: pecho al piso y salto con los dos pies",
+"reps": "40 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 3' de pausa entre vueltas: simulación de media competencia.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "75 % 1RM",
+"ejId": "b-sent",
+"reps": "4"
+},
+{
+"carga": "RIR 2 (2 repeticiones en reserva)",
+"ejId": "b-rdl",
+"reps": "8"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-bulg",
+"reps": "6+6"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X2 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxia",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio A · S4",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, los trineos y las estaciones de fuerza son las que más minutos agregan (Rappelt et al., 2026): se progresa hasta el peso Open y se suma fuerza base de piernas. SEMANA: Descarga en volumen con simulación: 2 vueltas a ritmo de competencia con distancias reales. Anotar tiempos por estación. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Open)",
+"sem": 4,
+"std": true
+},
+{
+"id": "std-hxib-s1",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "b-remoerg",
+"reps": "250 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "H 2 × 16 kg / M 2 × 12 kg",
+"ejId": "b-granjero",
+"reps": "50 m"
+},
+{
+"carga": "H 15 kg / M 8 kg",
+"ejId": "h-sblunge",
+"reps": "20 m"
+},
+{
+"carga": "H 6 kg / M 4 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "En bloques sin cortar; si hace falta, cortar en series de 10",
+"reps": "15"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 2' de pausa entre vueltas.",
+"vueltas": "X3 vueltas"
+},
+{
+"items": [
+{
+"carga": "70 % 1RM",
+"ejId": "b-pmconv",
+"reps": "6"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-estcam",
+"reps": "10+10"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-remo1",
+"reps": "10+10"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxib",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio B · S1",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, las estaciones de fuerza son las que más minutos agregan; el remo es de las estaciones más ligadas al resultado y los wall balls generan la FC, el lactato y el esfuerzo más altos de la competencia (Brandt et al., 2025; Rappelt et al., 2026). SEMANA: Bloque principal tipo competencia. Cargas por debajo del peso Open para afianzar la técnica. Registrar el tiempo de cada vuelta. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Open)",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxib-s2",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "b-remoerg",
+"reps": "300 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "H 2 × 20 kg / M 2 × 14 kg",
+"ejId": "b-granjero",
+"reps": "50 m"
+},
+{
+"carga": "H 15 kg / M 10 kg",
+"ejId": "h-sblunge",
+"reps": "20 m"
+},
+{
+"carga": "H 6 kg / M 4 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "En bloques sin cortar; si hace falta, cortar en series de 10",
+"reps": "20"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1'30\" de pausa entre vueltas.",
+"vueltas": "X4 vueltas"
+},
+{
+"items": [
+{
+"carga": "75 % 1RM",
+"ejId": "b-pmconv",
+"reps": "6"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-estcam",
+"reps": "10+10"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-remo1",
+"reps": "10+10"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxib",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio B · S2",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, las estaciones de fuerza son las que más minutos agregan; el remo es de las estaciones más ligadas al resultado y los wall balls generan la FC, el lactato y el esfuerzo más altos de la competencia (Brandt et al., 2025; Rappelt et al., 2026). SEMANA: Más vueltas y menos pausa. Subir las cargas del granjero y la bolsa. Wall balls sin cortar. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Open)",
+"sem": 2,
+"std": true
+},
+{
+"id": "std-hxib-s3",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "88-92 % FCmáx, ritmo constante",
+"ejId": "b-remoerg",
+"reps": "300 m"
+},
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "H 2 × 24 kg / M 2 × 16 kg (peso Open)",
+"ejId": "b-granjero",
+"reps": "60 m"
+},
+{
+"carga": "H 20 kg / M 10 kg (peso Open)",
+"ejId": "h-sblunge",
+"reps": "25 m"
+},
+{
+"carga": "H 6 kg / M 4 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "En bloques sin cortar; si hace falta, cortar en series de 10",
+"reps": "25"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1' de pausa entre vueltas.",
+"vueltas": "X4 vueltas"
+},
+{
+"items": [
+{
+"carga": "80 % 1RM",
+"ejId": "b-pmconv",
+"reps": "5"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-estcam",
+"reps": "8+8"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-remo1",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxib",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio B · S3",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, las estaciones de fuerza son las que más minutos agregan; el remo es de las estaciones más ligadas al resultado y los wall balls generan la FC, el lactato y el esfuerzo más altos de la competencia (Brandt et al., 2025; Rappelt et al., 2026). SEMANA: Semana de mayor carga: peso Open completo y vueltas más largas. Pausa de 1'. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Open)",
+"sem": 3,
+"std": true
+},
+{
+"id": "std-hxib-s4",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "90-95 % FCmáx, ritmo de competencia",
+"ejId": "b-remoerg",
+"reps": "500 m"
+},
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "H 2 × 24 kg / M 2 × 16 kg (peso Open)",
+"ejId": "b-granjero",
+"reps": "100 m"
+},
+{
+"carga": "H 20 kg / M 10 kg (peso Open)",
+"ejId": "h-sblunge",
+"reps": "50 m"
+},
+{
+"carga": "H 6 kg / M 4 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "En bloques sin cortar; si hace falta, cortar en series de 10",
+"reps": "50"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 3' de pausa entre vueltas: simulación de media competencia.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "75 % 1RM",
+"ejId": "b-pmconv",
+"reps": "4"
+},
+{
+"carga": "RIR 2, mancuernas",
+"ejId": "b-estcam",
+"reps": "8+8"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-remo1",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza para estaciones",
+"notas": "2' de pausa entre series.",
+"vueltas": "X2 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxib",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Intermedio B · S4",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En atletas no élite, las estaciones de fuerza son las que más minutos agregan; el remo es de las estaciones más ligadas al resultado y los wall balls generan la FC, el lactato y el esfuerzo más altos de la competencia (Brandt et al., 2025; Rappelt et al., 2026). SEMANA: Descarga en volumen con simulación: 2 vueltas a ritmo de competencia. Anotar tiempos por estación. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Open)",
+"sem": 4,
+"std": true
+},
+{
+"id": "std-hxpa-s1",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "h-skierg",
+"reps": "300 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "H 162 kg / M 122 kg (80 % Pro, con trineo)",
+"ejId": "b-sled",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "H 122 kg / M 82 kg (80 % Pro, con trineo)",
+"ejId": "h-sledpull",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Ritmo constante, sin pausas largas en el piso",
+"reps": "20 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1'30\" de pausa entre vueltas.",
+"vueltas": "X4 vueltas"
+},
+{
+"items": [
+{
+"carga": "75 % 1RM",
+"ejId": "b-sent",
+"reps": "6"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-hip",
+"reps": "8"
+},
+{
+"carga": "Corporal, bajada en 3-4\"",
+"ejId": "b-nord",
+"reps": "5"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X4 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpa",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro A · S1",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO la carrera está muy pareja entre atletas y las diferencias se dan en las estaciones (Rappelt et al., 2026): trineos al peso Pro y fuerza máxima para que cada estación cueste poco. SEMANA: Bloque principal tipo competencia. Trineos al 80 % del peso Pro. Registrar el tiempo de cada vuelta y la diferencia entre la primera y la última. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Pro)",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxpa-s2",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "h-skierg",
+"reps": "300 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "H 182 kg / M 137 kg (90 % Pro)",
+"ejId": "b-sled",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "H 138 kg / M 93 kg (90 % Pro)",
+"ejId": "h-sledpull",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Ritmo constante, sin pausas largas en el piso",
+"reps": "20 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1'15\" de pausa entre vueltas.",
+"vueltas": "X5 vueltas"
+},
+{
+"items": [
+{
+"carga": "80 % 1RM",
+"ejId": "b-sent",
+"reps": "5"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-hip",
+"reps": "8"
+},
+{
+"carga": "Corporal, bajada en 3-4\"",
+"ejId": "b-nord",
+"reps": "5"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X4 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpa",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro A · S2",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO la carrera está muy pareja entre atletas y las diferencias se dan en las estaciones (Rappelt et al., 2026): trineos al peso Pro y fuerza máxima para que cada estación cueste poco. SEMANA: Cinco vueltas y menos pausa. Trineos al 90 % del peso Pro. La última vuelta tiene que salir igual o más rápida que la primera. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Pro)",
+"sem": 2,
+"std": true
+},
+{
+"id": "std-hxpa-s3",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "600 m"
+},
+{
+"carga": "88-92 % FCmáx, ritmo constante",
+"ejId": "h-skierg",
+"reps": "350 m"
+},
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "600 m"
+},
+{
+"carga": "H 202 kg / M 152 kg (peso Pro)",
+"ejId": "b-sled",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "H 153 kg / M 103 kg (peso Pro)",
+"ejId": "h-sledpull",
+"reps": "25 m (2 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Ritmo constante, sin pausas largas en el piso",
+"reps": "25 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1' de pausa entre vueltas.",
+"vueltas": "X5 vueltas"
+},
+{
+"items": [
+{
+"carga": "85 % 1RM",
+"ejId": "b-sent",
+"reps": "4"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-hip",
+"reps": "6"
+},
+{
+"carga": "Corporal, bajada en 3-4\"",
+"ejId": "b-nord",
+"reps": "5"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X4 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpa",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro A · S3",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO la carrera está muy pareja entre atletas y las diferencias se dan en las estaciones (Rappelt et al., 2026): trineos al peso Pro y fuerza máxima para que cada estación cueste poco. SEMANA: Semana de mayor carga: peso Pro completo y vueltas más largas. Pausa de 1'. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Pro)",
+"sem": 3,
+"std": true
+},
+{
+"id": "std-hxpa-s4",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-wgs",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-askip",
+"reps": "2 × 20 m"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "90-95 % FCmáx, ritmo de competencia",
+"ejId": "h-skierg",
+"reps": "500 m"
+},
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "H 202 kg / M 152 kg (peso Pro)",
+"ejId": "b-sled",
+"reps": "50 m (4 × 12,5 m)"
+},
+{
+"carga": "H 153 kg / M 103 kg (peso Pro)",
+"ejId": "h-sledpull",
+"reps": "50 m (4 × 12,5 m)"
+},
+{
+"carga": "Corporal",
+"ejId": "h-bbj",
+"notas": "Ritmo constante, sin pausas largas en el piso",
+"reps": "40 m"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 2' de pausa entre vueltas: simulación de media competencia.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "80 % 1RM",
+"ejId": "b-sent",
+"reps": "3"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-hip",
+"reps": "6"
+},
+{
+"carga": "Corporal, bajada en 3-4\"",
+"ejId": "b-nord",
+"reps": "4"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpa",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro A · S4",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO la carrera está muy pareja entre atletas y las diferencias se dan en las estaciones (Rappelt et al., 2026): trineos al peso Pro y fuerza máxima para que cada estación cueste poco. SEMANA: Descarga en volumen con simulación: 2 vueltas a ritmo de competencia con distancias reales. Fuerza al 80 % para llegar fresco. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + SkiErg, trineos y burpees (Pro)",
+"sem": 4,
+"std": true
+},
+{
+"id": "std-hxpb-s1",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "b-remoerg",
+"reps": "300 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "H 2 × 24 kg / M 2 × 20 kg",
+"ejId": "b-granjero",
+"reps": "50 m"
+},
+{
+"carga": "H 25 kg / M 15 kg",
+"ejId": "h-sblunge",
+"reps": "25 m"
+},
+{
+"carga": "H 9 kg / M 6 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "Sin cortar; objetivo: series de 25",
+"reps": "25"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1'30\" de pausa entre vueltas.",
+"vueltas": "X4 vueltas"
+},
+{
+"items": [
+{
+"carga": "75 % 1RM",
+"ejId": "b-pmconv",
+"reps": "6"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-pushpr",
+"reps": "6"
+},
+{
+"carga": "Corporal",
+"ejId": "b-plankrot",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X4 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpb",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro B · S1",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO las diferencias se dan en las estaciones; los wall balls fueron la estación que más mejoró en los top 100 y el remo de las más ligadas al resultado (Rappelt et al., 2026). SEMANA: Bloque principal tipo competencia. Cargas por debajo del peso Pro. Registrar el tiempo de cada vuelta. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Pro)",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxpb-s2",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "85-90 % FCmáx, ritmo constante",
+"ejId": "b-remoerg",
+"reps": "300 m"
+},
+{
+"carga": "85-90 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "500 m"
+},
+{
+"carga": "H 2 × 28 kg / M 2 × 24 kg",
+"ejId": "b-granjero",
+"reps": "50 m"
+},
+{
+"carga": "H 25 kg / M 20 kg",
+"ejId": "h-sblunge",
+"reps": "25 m"
+},
+{
+"carga": "H 9 kg / M 6 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "Sin cortar; objetivo: series de 25",
+"reps": "25"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1'15\" de pausa entre vueltas.",
+"vueltas": "X5 vueltas"
+},
+{
+"items": [
+{
+"carga": "80 % 1RM",
+"ejId": "b-pmconv",
+"reps": "5"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-pushpr",
+"reps": "6"
+},
+{
+"carga": "Corporal",
+"ejId": "b-plankrot",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X4 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpb",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro B · S2",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO las diferencias se dan en las estaciones; los wall balls fueron la estación que más mejoró en los top 100 y el remo de las más ligadas al resultado (Rappelt et al., 2026). SEMANA: Cinco vueltas y menos pausa. Subir el granjero y la bolsa. Wall balls sin cortar. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Pro)",
+"sem": 2,
+"std": true
+},
+{
+"id": "std-hxpb-s3",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "600 m"
+},
+{
+"carga": "88-92 % FCmáx, ritmo constante",
+"ejId": "b-remoerg",
+"reps": "350 m"
+},
+{
+"carga": "88-92 % FCmáx (ritmo HYROX)",
+"ejId": "h-carrera",
+"reps": "600 m"
+},
+{
+"carga": "H 2 × 32 kg / M 2 × 24 kg (peso Pro)",
+"ejId": "b-granjero",
+"reps": "60 m"
+},
+{
+"carga": "H 30 kg / M 20 kg (peso Pro)",
+"ejId": "h-sblunge",
+"reps": "25 m"
+},
+{
+"carga": "H 9 kg / M 6 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "Sin cortar; objetivo: series de 25",
+"reps": "30"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 1' de pausa entre vueltas.",
+"vueltas": "X5 vueltas"
+},
+{
+"items": [
+{
+"carga": "85 % 1RM",
+"ejId": "b-pmconv",
+"reps": "4"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-pushpr",
+"reps": "5"
+},
+{
+"carga": "Corporal",
+"ejId": "b-plankrot",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X4 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpb",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro B · S3",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO las diferencias se dan en las estaciones; los wall balls fueron la estación que más mejoró en los top 100 y el remo de las más ligadas al resultado (Rappelt et al., 2026). SEMANA: Semana de mayor carga: peso Pro completo y vueltas más largas. Pausa de 1'. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Pro)",
+"sem": 3,
+"std": true
+},
+{
+"id": "std-hxpb-s4",
+"bloques": [
+{
+"items": [
+{
+"carga": "60-70 % FCmáx",
+"ejId": "h-carrera",
+"reps": "800 m"
+},
+{
+"carga": "",
+"ejId": "b-9090",
+"reps": "5+5"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-pogo",
+"reps": "2 × 20"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "Continuo, sin pausa.",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "90-95 % FCmáx, ritmo de competencia",
+"ejId": "b-remoerg",
+"reps": "500 m"
+},
+{
+"carga": "90-95 % FCmáx (ritmo de competencia)",
+"ejId": "h-carrera",
+"reps": "1 km"
+},
+{
+"carga": "H 2 × 32 kg / M 2 × 24 kg (peso Pro)",
+"ejId": "b-granjero",
+"reps": "100 m"
+},
+{
+"carga": "H 30 kg / M 20 kg (peso Pro)",
+"ejId": "h-sblunge",
+"reps": "50 m"
+},
+{
+"carga": "H 9 kg / M 6 kg (blanco 3 m / 2,7 m)",
+"ejId": "h-wallball",
+"notas": "Sin cortar; objetivo: series de 25",
+"reps": "50"
+}
+],
+"nombre": "Bloque HYROX: carrera + estaciones",
+"notas": "Sin pausa entre ejercicios. 2' de pausa entre vueltas: simulación de media competencia.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "80 % 1RM",
+"ejId": "b-pmconv",
+"reps": "3"
+},
+{
+"carga": "RIR 2",
+"ejId": "b-pushpr",
+"reps": "5"
+},
+{
+"carga": "Corporal",
+"ejId": "b-plankrot",
+"reps": "8+8"
+}
+],
+"nombre": "Fuerza máxima",
+"notas": "2' de pausa entre series.",
+"vueltas": "X3 series"
+}
+],
+"cat": "hyrox",
+"grp": "std-hxpb",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Pro B · S4",
+"notas": "BASE CIENTÍFICA: la carrera ocupa entre el 50 y el 59 % del tiempo total de HYROX y el VO2máx y el volumen de entrenamiento aeróbico son los mejores predictores del tiempo final (Brandt et al., 2025; Rappelt et al., 2026). La competencia se hace un 80 % del tiempo al 90-100 % de la FCmáx, con lactato medio de ~6 mmol/L y picos de ~8,5 mmol/L en wall balls (Brandt et al., 2025). Por eso: carrera intercalada con estaciones (correr fatigado), intensidad por % de FCmáx individual y la fuerza después del bloque principal (primero la cualidad prioritaria). Completar la semana con 2 sesiones de carrera: 1 continua al 65-75 % FCmáx y 1 de intervalos. En PRO las diferencias se dan en las estaciones; los wall balls fueron la estación que más mejoró en los top 100 y el remo de las más ligadas al resultado (Rappelt et al., 2026). SEMANA: Descarga en volumen con simulación: 2 vueltas a ritmo de competencia. Fuerza al 80 % para llegar fresco. Referencias: Brandt T, et al. Front Physiol 2025;16:1519240. Rappelt L, et al. Front Physiol 2026;17:1847569.",
+"objetivo": "Carrera + remo, granjero, estocadas y wall balls (Pro)",
+"sem": 4,
+"std": true
+},
+{
+"id": "std-hxx-d1",
+"bloques": [
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-carrera",
+"reps": "100 m"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "6"
+},
+{
+"carga": "Corporal",
+"ejId": "b-estatr",
+"reps": "6"
+},
+{
+"carga": "",
+"ejId": "h-wallball",
+"reps": "6"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-carrera",
+"reps": "400 m"
+},
+{
+"carga": "",
+"ejId": "h-wallball",
+"reps": "30"
+},
+{
+"carga": "",
+"ejId": "b-granjero",
+"reps": "60 m"
+}
+],
+"nombre": "Workout · Bloque A",
+"notas": "Alternado con el bloque B: A, B, A, B.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "b-sled",
+"reps": "25 m"
+},
+{
+"carga": "",
+"ejId": "h-sblunge",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-remoerg",
+"notas": "O SkiErg, misma distancia",
+"reps": "500/400 m"
+},
+{
+"carga": "",
+"ejId": "b-bici",
+"notas": "Opción assault bike",
+"reps": "1000/800 m"
+}
+],
+"nombre": "Workout · Bloque B",
+"notas": "Alternado con el bloque A. Elegir una sola máquina.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-legraise",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-kbswing",
+"reps": "8+8"
+},
+{
+"carga": "",
+"ejId": "b-plank",
+"reps": "30\""
+}
+],
+"nombre": "Final",
+"notas": "",
+"vueltas": ""
+}
+],
+"cat": "hyrox",
+"extra": true,
+"grp": "std-hxx-d1",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Extra · Día 1",
+"notas": "Cómo hacerla: entrada en calor, una pasada. Después bloque A y bloque B, y repetir los dos (A, B, A, B). En el bloque B elegir una sola máquina: remo, SkiErg o assault bike. Final, una pasada.",
+"objetivo": "Carrera, wall balls, sled push y máquina",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxx-d2",
+"bloques": [
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-carrera",
+"reps": "100 m"
+},
+{
+"carga": "Corporal",
+"ejId": "b-step",
+"reps": "6"
+},
+{
+"carga": "Corporal",
+"ejId": "b-estatr",
+"reps": "6"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-carrera",
+"notas": "Juntos",
+"reps": "400 m"
+},
+{
+"carga": "",
+"ejId": "h-sledpull",
+"notas": "A",
+"reps": "15 m"
+},
+{
+"carga": "",
+"ejId": "b-granjero",
+"notas": "B",
+"reps": "60 m"
+},
+{
+"carga": "",
+"ejId": "b-boxj",
+"notas": "Cada uno",
+"reps": "15"
+}
+],
+"nombre": "Workout en parejas",
+"notas": "",
+"vueltas": "X3 vueltas"
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "b-kbsw",
+"reps": "8+8"
+},
+{
+"carga": "",
+"ejId": "b-dead",
+"notas": "Pausa de 2\" en cada repetición",
+"reps": "10"
+},
+{
+"carga": "",
+"ejId": "b-planklab",
+"notas": "Plancha lateral estrella",
+"reps": "10\""
+}
+],
+"nombre": "Final",
+"notas": "",
+"vueltas": ""
+}
+],
+"cat": "hyrox",
+"extra": true,
+"grp": "std-hxx-d2",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Extra · Día 2",
+"notas": "Cómo hacerla: entrada en calor, una pasada. 3 vueltas en parejas: corren 400 m juntos, después uno hace el sled pull (A) mientras el otro hace el farmer carry (B), y cambian. Cierran cada vuelta con 15 saltos al cajón cada uno. Final, una pasada.",
+"objetivo": "En parejas: carrera, sled pull y farmer carry",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxx-d3",
+"bloques": [
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-carrera",
+"reps": "100 m"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "6"
+},
+{
+"carga": "Corporal",
+"ejId": "b-estcam",
+"reps": "6"
+},
+{
+"carga": "",
+"ejId": "h-burpee",
+"reps": "4"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-skierg",
+"notas": "O remo, misma distancia",
+"reps": "500/400 m"
+},
+{
+"carga": "",
+"ejId": "b-sled",
+"reps": "20 m"
+},
+{
+"carga": "",
+"ejId": "h-bbj",
+"reps": "12"
+},
+{
+"carga": "",
+"ejId": "b-granjero",
+"reps": "80 m"
+},
+{
+"carga": "",
+"ejId": "h-sblunge",
+"reps": "24"
+},
+{
+"carga": "",
+"ejId": "h-wallball",
+"notas": "A continuación de las estocadas",
+"reps": "24"
+}
+],
+"nombre": "Workout · Primera parte",
+"notas": "400 m de carrera antes de cada estación.",
+"vueltas": "X2 vueltas"
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-swingam",
+"reps": "24"
+},
+{
+"carga": "",
+"ejId": "b-boxj",
+"reps": "12"
+},
+{
+"carga": "",
+"ejId": "h-wallball",
+"reps": "24"
+},
+{
+"carga": "",
+"ejId": "b-granjero",
+"reps": "40 m"
+}
+],
+"nombre": "Workout · Segunda parte",
+"notas": "",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-situp",
+"reps": "12"
+},
+{
+"carga": "",
+"ejId": "h-pushplank",
+"reps": "30\""
+}
+],
+"nombre": "Final",
+"notas": "",
+"vueltas": ""
+}
+],
+"cat": "hyrox",
+"extra": true,
+"grp": "std-hxx-d3",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Extra · Día 3",
+"notas": "Cómo hacerla: entrada en calor, una pasada. Primera parte, 2 vueltas: 400 m de carrera antes de cada una de las 5 estaciones; los wall balls van pegados a las estocadas, sin correr en el medio. Segunda parte, una vez. Final, una pasada.",
+"objetivo": "Carrera + 5 estaciones y segundo bloque",
+"sem": 1,
+"std": true
+},
+{
+"id": "std-hxx-d4",
+"bloques": [
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-carrera",
+"reps": "100 m"
+},
+{
+"carga": "",
+"ejId": "b-sentpc",
+"reps": "6"
+},
+{
+"carga": "Corporal",
+"ejId": "b-estatr",
+"reps": "6"
+},
+{
+"carga": "",
+"ejId": "h-burpee",
+"reps": "4"
+}
+],
+"nombre": "Entrada en calor",
+"notas": "",
+"vueltas": ""
+},
+{
+"items": [
+{
+"carga": "",
+"ejId": "h-skierg",
+"reps": "750/600 m"
+},
+{
+"carga": "",
+"ejId": "h-sledpull",
+"reps": "40 m"
+},
+{
+"carga": "",
+"ejId": "h-bbj",
+"reps": "20"
+},
+{
+"carga": "",
+"ejId": "b-remoerg",
+"reps": "1000 m"
+},
+{
+"carga": "",
+"ejId": "b-granjero",
+"reps": "160 m"
+},
+{
+"carga": "",
+"ejId": "h-sblunge",
+"reps": "60"
+},
+{
+"carga": "",
+"ejId": "h-wallball",
+"reps": "20"
+}
+],
+"nombre": "Workout",
+"notas": "1 vuelta. 400 m de carrera antes de cada estación.",
+"vueltas": ""
+}
+],
+"cat": "hyrox",
+"extra": true,
+"grp": "std-hxx-d4",
+"jug": "Rutinas estándar",
+"nombre": "HYROX Extra · Día 4",
+"notas": "Cómo hacerla: entrada en calor, una pasada. 1 vuelta: 400 m de carrera antes de cada una de las 7 estaciones, en orden. Es el día más cargado: arrancar más lento de lo que pide el cuerpo.",
+"objetivo": "Carrera + 7 estaciones",
+"sem": 1,
+"std": true
+}
+]
