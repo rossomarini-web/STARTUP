@@ -1,0 +1,8 @@
+# Solo para desplegar con wrangler (opcional). El secreto FIREBASE_SA se carga aparte:
+#   npx wrangler secret put FIREBASE_SA
+name = "startup-alertas"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/15 * * * *"]
