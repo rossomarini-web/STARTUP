@@ -2,7 +2,7 @@
    El deportista lo activa, elige sus días y su hora. Se guarda en perfiles/{uid}.alerta
    y el worker "startup-alertas" (carpeta alertas/) manda la notificación a esa hora. */
 (function(){
-const MSG='¡Hoy hay que entrenar! Sé cada día mejor';
+const MSG='¡Hoy hay que entrenar, vamos con todo! ¡Sé cada día mejor!';
 const DIAS=[['1','Lun'],['2','Mar'],['3','Mié'],['4','Jue'],['5','Vie'],['6','Sáb'],['0','Dom']];
 const A=window.ALR={st:null,cargando:false,busy:false,msg:'',err:''};
 const rr=()=>{try{window.__rr&&window.__rr()}catch(e){}};

@@ -2,7 +2,7 @@
 
 El deportista lo activa desde **Mis rutinas → Recordatorio de entrenamiento**, elige sus días y su hora.
 Se guarda en `perfiles/{uid}.alerta` y este worker manda la notificación
-«¡Hoy hay que entrenar! Sé cada día mejor» cada día elegido, a la hora elegida (franjas de 15 minutos).
+«¡Hoy hay que entrenar, vamos con todo! ¡Sé cada día mejor!» cada día elegido, a la hora elegida (franjas de 15 minutos).
 
 ## Puesta en marcha (una sola vez)
 1. **Firebase → Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada.**

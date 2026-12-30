@@ -1,9 +1,9 @@
 /* Worker "startup-alertas": cada 15 minutos busca a los deportistas que activaron el
    recordatorio (perfiles/{uid}.alerta.on == true) y, si es uno de sus días y su hora,
-   les manda la notificación «¡Hoy hay que entrenar! Sé cada día mejor».
+   les manda la notificación «¡Hoy hay que entrenar, vamos con todo! ¡Sé cada día mejor!».
    Necesita el secreto FIREBASE_SA (el JSON de la cuenta de servicio de Firebase)
    y un activador cron cada 15 minutos (ver README). */
-const MSG = { title: 'TRABAJOS INDIVIDUALIZADOS', body: '¡Hoy hay que entrenar! Sé cada día mejor' };
+const MSG = { title: 'TRABAJOS INDIVIDUALIZADOS', body: '¡Hoy hay que entrenar, vamos con todo! ¡Sé cada día mejor!' };
 const APP_URL = 'https://startup.rossomarini.workers.dev/';
 const DEF_TZ = 'America/Argentina/Cordoba';
 
