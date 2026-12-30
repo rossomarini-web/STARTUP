@@ -2151,7 +2151,7 @@ if(v.every(x=>x>=5))return['r',"Entiendo que estás cansado. En caso de tener ej
 if(v.every(x=>x>=4&&x<=5))return['o','Hoy va a costarte, entrená lo mejor que puedas.'];
 if(+w.w.dol>=4)return['r','No entrenes con dolor. Si el mismo no te permite realizar ciertas acciones, andá al médico en caso de que creas que es necesario y avisale a Tomi.'];
 if(v.every(x=>x<=3))return v.filter(x=>x===3).length<=1?['g','Estás muy bien, ¡entrená a full!']:['g','Estás bien, entrená lo mejor que puedas.'];
-if(+w.w.ani>=4&&o.every(x=>x<=3))return['y','Estás muy bien, ¡sobreponete a tus ganas y ganá el día!'];
+if(+w.w.ani>=4&&o.every(x=>x<=3))return['y','Estás muy bien, ¡sobreponete a tu estado de ánimo y ganá el día!'];
 return['o','Hoy va a costarte. Sobreponete a la fatiga: es importante saber el límite propio, no arriesgar de más.']}
 function rAlert(r){if(r===''||r==null)return null;r=+r;if(r<3)return['g','Podés volver a entrenar al día siguiente, en caso de tenerlo programado.'];if(r<=4)return['y','Es importante que mañana, en caso de que te toque entrenar, respondas conscientemente el wellness para definir si hay que adaptar o no el estímulo.'];return['r','Evaluá cómo te levantás, respondé el wellness del siguiente entrenamiento de forma consciente y seguí las recomendaciones. Alimentate bien y dormí bien hoy (no menos de 8 horas). Mañana, al levantarte, sería bueno que hagas movilidad general para empezar bien el día.']}
 const ALC={g:['#1f6b3a','#fff'],y:['#f2c230','#3a2a00'],o:['#d9822b','#2e1a00'],r:['#b3132f','#fff']};
