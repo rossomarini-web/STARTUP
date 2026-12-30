@@ -40,7 +40,7 @@ async function run(env, forzar = false) {
     if (!forzar) {
       if (!dias.includes(String(L.dow))) continue;
       if (a.ultimo === L.fecha) continue;                      // ya se avisó hoy
-      const [hh, mm] = String(a.hora || '18:00').split(':').map(Number);
+      const [hh, mm] = String(a.hora || '07:00').split(':').map(Number);
       const dif = L.min - (hh * 60 + mm);
       if (dif < 0 || dif >= 15) continue;                       // no es su franja de 15 minutos
     }

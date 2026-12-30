@@ -12,7 +12,7 @@ const iOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform
 const instalada=()=>window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 async function ref(){const db=await window.claude.use('db');const u=await window.claude.use('user');const id=await u.id();if(!id)throw new Error('sin usuario');return db.doc('perfiles/'+id)}
 
-A.load=async function(){if(A.cargando)return;A.cargando=true;try{const s=await (await ref()).get();const a=s.exists&&(s.data()||{}).alerta;A.st=Object.assign({on:false,dias:[],hora:'18:00',tokens:[]},a||{})}catch(e){A.st={on:false,dias:[],hora:'18:00',tokens:[]}}A.cargando=false;rr()};
+A.load=async function(){if(A.cargando)return;A.cargando=true;try{const s=await (await ref()).get();const a=s.exists&&(s.data()||{}).alerta;A.st=Object.assign({on:false,dias:[],hora:'07:00',tokens:[]},a||{})}catch(e){A.st={on:false,dias:[],hora:'07:00',tokens:[]}}A.cargando=false;rr()};
 
 async function guardar(patch){A.st=Object.assign({},A.st,patch,{tz:tz(),ts:Date.now()});const r=await ref();await r.set({alerta:A.st},{merge:true})}
 
